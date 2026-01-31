@@ -1,0 +1,28 @@
+version: "3.9"
+
+services:
+  cpp:
+    build: ./cpp-code
+    volumes:
+      - ./cpp-code:/app
+    depends_on:
+      - db
+    stdin_open: true
+    tty: true
+
+  db:
+    image: mariadb:10.6
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: root
+      MARIADB_DATABASE: testdb
+      MARIADB_USER: user
+      MARIADB_PASSWORD: pass
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./mysql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  mysql_data:

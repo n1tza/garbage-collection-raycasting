@@ -1,0 +1,13 @@
+# Build output
+cpp-code/main
+cpp-code/cmake_install.cmake
+cpp-code/CMakeCache.txt
+cpp-code/CMakeFiles/
+cpp-code/Makefile
+
+# macOS
+.DS_Store
+
+# Config with secrets (if any)
+*.local
+.env
