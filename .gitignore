@@ -9,5 +9,6 @@ cpp-code/Makefile
 .DS_Store
 
 # Config with secrets (if any)
+config/config.h
 *.local
 .env
