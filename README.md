@@ -1,4 +1,4 @@
-# CPP_Environment
+# Point-In-Polygon Ray Casting Algorithm
 
 A C++ application that performs point-in-polygon spatial queries by loading points and polygons from MySQL, then determining which points lie inside which polygons using the ray casting algorithm.
 
